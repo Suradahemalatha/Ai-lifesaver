@@ -1,1 +1,20 @@
-AI LifeSaver is an AI-powered emergency response and healthcare assistance platform that provides instant first-aid guidance, symptom analysis, emergency contact alerts, nearby hospital recommendations, and health risk insights. Built using Generative AI, it delivers quick, accurate, and user-friendly support during critical situations, helping users make informed decisions while reducing emergency response time. The platform aims to improve accessibility to life-saving information and enhance public safety through intelligent AI assistance.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/7f64f05b-ac5d-47be-967c-be1a9e56b7f1
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
